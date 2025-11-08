@@ -1,0 +1,11 @@
+*{
+  margin: 0;padding: 0;box-sizing: border-box;
+}
+main{
+  min-height: calc(-150px + 100vh);
+  margin-top: 105px;
+  background-color: #1ABC9C;
+}
+router-outlet+*,router-outlet+*>div {
+  min-height: inherit;
+}
